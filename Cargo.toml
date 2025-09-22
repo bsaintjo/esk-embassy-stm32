@@ -38,3 +38,5 @@ embassy-sync = "0.7.2"
 heapless = "0.9.1"
 anyhow = { version = "1.0.99", default-features = false }
 tm1637-embedded-hal = "0.5.1"
+ssd1306 = "0.10.0"
+embedded-graphics = "0.8.1"
